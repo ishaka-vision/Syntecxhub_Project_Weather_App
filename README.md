@@ -120,3 +120,4 @@ This project is open source and available for educational purposes.
 
 Built with ❤️ as a weather app learning project
 "# Syntecxhub_Project_Weather_App" 
+"# Syntecxhub_Project_Weather_App" 
